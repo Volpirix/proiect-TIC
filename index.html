@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terraria World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="themeBtn">🌙 Schimbă tema</button>
+
+    <header>
+        <img src="logo.jpg" alt="Terraria Logo" class="logo">
+        <h1>Terraria World</h1>
+        <p>Explorează, construiește și supraviețuiește!</p>
+    </header>
+
+    <nav>
+        <a href="#despre">Despre</a>
+        <a href="#bossi">Bossi</a>
+        <a href="#biome">Biome</a>
+        <a href="#galerie">Galerie</a>
+    </nav>
+
+    <section id="despre">
+        <h2>Despre Terraria</h2>
+        <p>
+            Terraria este un joc de aventură și supraviețuire în care jucătorii explorează lumi generate aleatoriu, construiesc baze și înfruntă numeroși inamici și bossi.
+        </p>
+    </section>
+
+    <section id="bossi">
+        <h2>Bossi Populari</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Eye of Cthulhu</h3>
+                <p>Unul dintre primii bossi ai jocului și o provocare importantă pentru jucătorii noi.</p>
+            </div>
+
+            <div class="card">
+                <h3>Skeletron</h3>
+                <p>Păzește intrarea în Dungeon și trebuie învins pentru a continua aventura.</p>
+            </div>
+
+            <div class="card">
+                <h3>Moon Lord</h3>
+                <p>Bossul final și cel mai puternic inamic din Terraria.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="biome">
+        <h2>Biome</h2>
+
+        <ul>
+            <li>Forest</li>
+            <li>Desert</li>
+            <li>Jungle</li>
+            <li>Snow</li>
+            <li>Corruption</li>
+            <li>Crimson</li>
+        </ul>
+    </section>
+
+    <section id="galerie">
+        <h2>Galerie Terraria</h2>
+
+        <div class="gallery">
+            <img src="logo.jpg" alt="Terraria">
+            <img src="mapa.jpg" alt="Harta Terraria">
+            <img src="eye.jpg" alt="Eye of Cthulhu">
+        </div>
+    </section>
+
+        <script>
+        const btn = document.getElementById("themeBtn");
+
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+        });
+    </script>
+
+</body>
+</html>
